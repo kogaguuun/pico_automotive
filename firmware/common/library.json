@@ -1,0 +1,1 @@
+{"build":{"srcDir":"."},"description":"Shared communication-format definitions for the pico_automotive firmware projects (packet structs and constants only, platform independent).","name":"common","version":"1.0.0"}
